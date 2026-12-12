@@ -6,6 +6,7 @@
 // MagicTarget::sub_140552840: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActiveEffect, EffectNode, EffectVisitor, Sub140552840Visitor, Sub5d2f30Visitor, unknown08: GUESS(low)
+// Sub5d2f30Visitor::Accept: OBSERVED; the visitor's vtable slot the 0x5d2f30 body builds
 // ActiveEffect::Function5bb3b0: GUESS(low); the 0x5d0db0 body calls the effect's own slot with one flag
 // ActiveEffect::Function5bb090, ActiveEffect::Function5bb0a0: GUESS(low); the two callees the 0x5d1930 body reaches
 // ActiveEffect::field7C, Function5d0db0: GUESS(low); placeholder name for the flag word the body tests

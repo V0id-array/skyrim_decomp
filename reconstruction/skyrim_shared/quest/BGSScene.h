@@ -41,11 +41,12 @@ public:
     std::uint8_t unk14b : 1;   // 14, bit 1
 };
 
-// TESQuest::CreateRefHandleByAliasID: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESQuest is declared in its own header; only the member this unit calls is restated here.
+// TESQuest::Function3d8590: OBSERVED; same address and signature as the definition in TESQuest.cpp
 class TESQuest
 {
 public:
-    BSPointerHandle& CreateRefHandleByAliasID(BSPointerHandle& a_handle, std::uint32_t a_aliasID);  // 0x3d8590
+    std::uint32_t* Function3d8590(std::uint32_t* a_out, std::uint32_t a_aliasID);  // 0x3d8590
 };
 
 // Function3ac6e0: GUESS(low); the direct callee at 0x3ac6e0

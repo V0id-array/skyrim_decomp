@@ -118,7 +118,7 @@ void BGSScene::Function3a7d20(HandledObject* a_object)
         if (action) {
             if (action->unk14 & 1) {
                 BSPointerHandle aliasHandle;
-                parentQuest->CreateRefHandleByAliasID(aliasHandle, action->actorID);
+                parentQuest->Function3d8590(&aliasHandle.value, action->actorID);
                 BSPointerHandle* resolved =
                     BSPointerHandleManagerInterface::Function2f60c0(a_object, &resolvedHandle);
                 if (aliasHandle.value == resolved->value) {

@@ -108,7 +108,8 @@ public:
  bool unk1D8,unk1D9;
 };
 static_assert(sizeof(Projectile)==0x1E0,"AE projectile size");
-// MissileProjectile: EXE_RTTI; the constructor at 0x7f1fc0 sets formType 0x3F (ProjectileMissile).
+// MissileProjectile: EXE_RTTI; its constructor is matched at 0x7f2020 in the unit that owns it, and
+// is declared here only because this unit instantiates the class.
 class MissileProjectile : public Projectile {
 public:
  MissileProjectile();
