@@ -1,5 +1,6 @@
 // Source exposure: mixed (local binary analysis and public names).
 // Code origin: Stamped as a twin of matched 0x183940 (skyrim_shared/extradata/ExtraReflectorRefs): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none. Body synthesized from the bounded leaf template.
 // Clear: GUESS(low); the release order and the context constant are read from the pinned listing
 // 0x1833f0 Owner1833f0::Function1833f0
