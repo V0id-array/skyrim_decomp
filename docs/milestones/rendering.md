@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 14 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 12 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 455 | 397 | 87.3% | 21 | 3 | 34 | 0 | 15975 |
 | B: Shaders and materials | 483 | 282 | 58.4% | 1 | 33 | 167 | 0 | 86223 |
 | C: Batching, passes, camera, culling | 359 | 308 | 85.8% | 0 | 10 | 41 | 0 | 29720 |
-| D: Image space, sky, water system | 797 | 732 | 91.8% | 1 | 8 | 56 | 0 | 55433 |
+| D: Image space, sky, water system | 797 | 732 | 91.8% | 0 | 9 | 56 | 0 | 55483 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2227 | 1826 | 82.0% | 23 | 54 | 324 | 0 | 229929 |
-| Adjacent, not assigned | 1136 | 748 | 65.8% | 2 | 60 | 326 | 0 | 151235 |
+| **Total A-E** | 2227 | 1826 | 82.0% | 22 | 55 | 324 | 0 | 229979 |
+| Adjacent, not assigned | 1136 | 748 | 65.8% | 0 | 62 | 326 | 0 | 151516 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -303,7 +303,7 @@ Scope: image space, sky, weather, fog, water.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| D2 Image space: manager, effects and image-space shaders | 670 | 635 | 1 | 6 | 28 | 0 | absent from the ready queue (28) | bsshader |
+| D2 Image space: manager, effects and image-space shaders | 670 | 635 | 0 | 7 | 28 | 0 | absent from the ready queue (28) | bsshader |
 | D3 Sky, sun, clouds, weather and fog | 86 | 65 | 0 | 0 | 21 | 0 | absent from the ready queue (19) | skyrim_shared |
 | D4 Water system, displacement and reflections | 41 | 32 | 0 | 2 | 7 | 0 | absent from the ready queue (7) | skyrim_shared |
 
@@ -323,7 +323,7 @@ Scope: image space, sky, weather, fog, water.
 | TESImagespaceManager | D2 | 6 | 4 | 0 | 0 | 2 | 0 | 0 |
 | ImageSpaceEffectDepthOfField | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectRefraction | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
-| BSImagespaceShaderISLightingCompositeMenu | D2 | 4 | 3 | 1 | 0 | 0 | 0 | 0 |
+| BSImagespaceShaderISLightingCompositeMenu | D2 | 4 | 3 | 0 | 1 | 0 | 0 | 0 |
 | ImageSpaceEffectHDR | D2 | 3 | 1 | 0 | 0 | 2 | 0 | 0 |
 | ImageSpaceEffectMap | D2 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectVolumetricLighting | D2 | 3 | 1 | 0 | 0 | 2 | 0 | 0 |
@@ -379,7 +379,7 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 666 | 468 | 2 | 38 | 158 | 0 | absent from the ready queue (151) | gamebryo |
+| X1 Particle systems and emitters | 666 | 468 | 0 | 40 | 158 | 0 | absent from the ready queue (151) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 8 | 0 | 11 | 30 | 0 | absent from the ready queue (30) | bsscaleform |
 | X3 Game cameras and camera states | 163 | 108 | 0 | 5 | 50 | 0 | absent from the ready queue (47) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 258 | 164 | 0 | 6 | 88 | 0 | absent from the ready queue (86) | skyrim_shared |
@@ -389,7 +389,7 @@ Scope: listed for context, owned by the general rounds.
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | NiPSysEmitterCtlr | X1 | 23 | 15 | 0 | 2 | 6 | 0 | 30 |
-| NiParticleSystem | X1 | 21 | 9 | 2 | 2 | 8 | 0 | 0 |
+| NiParticleSystem | X1 | 21 | 9 | 0 | 4 | 8 | 0 | 0 |
 | BSMasterParticleSystem | X1 | 20 | 14 | 0 | 0 | 6 | 0 | 0 |
 | BSParticleSystemManager | X1 | 19 | 12 | 0 | 0 | 7 | 0 | 0 |
 | NiPSysData | X1 | 19 | 14 | 0 | 0 | 5 | 0 | 22 |
@@ -553,6 +553,7 @@ Scope: listed for context, owned by the general rounds.
 | RVA | Name | Size | State | Callers unlocked |
 |---|---|---:|---|---:|
 | `0x2a8440` | TESImageSpaceModifier::MakeDefaultGetHit | 25 | ready | 0 |
+| `0x150a7e0` | BSImagespaceShaderISLightingCompositeMenu::Unk_0D | 50 | ready | 0 |
 | `0x1585a20` | ImageSpaceEffectNoise::sub_14132B340 | 115 | ready | 1 |
 | `0x528ba0` | TESWaterNormals::ctor | 125 | ready | 0 |
 | `0x152ae10` | ImageSpaceShaderParam::ctor | 148 | ready | 0 |
