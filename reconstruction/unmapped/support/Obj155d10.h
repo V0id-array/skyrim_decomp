@@ -14,5 +14,5 @@ public:
 
     std::uint64_t unk00;  // 00
     std::uint64_t unk08;  // 08
-    std::uint32_t unk10;  // 10
+    float unk10;  // 10
 };

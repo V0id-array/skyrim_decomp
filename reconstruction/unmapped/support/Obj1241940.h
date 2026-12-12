@@ -12,8 +12,8 @@ class Obj1241940
 public:
     Obj1241940& Function1241940();
 
-    std::uint32_t unk00;  // 00
-    std::uint32_t unk04;  // 04
-    std::uint32_t unk08;  // 08
-    std::uint32_t unk0C;  // 0C
+    float unk00;  // 00
+    float unk04;  // 04
+    float unk08;  // 08
+    float unk0C;  // 0C
 };

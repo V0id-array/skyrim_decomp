@@ -8,9 +8,9 @@
 
 Obj1241940& Obj1241940::Function1241940()
 {
-    unk00 = 0x3EB2B8C3;
-    unk04 = 0x42480000;
-    unk08 = 0x40060A92;
-    unk0C = 0x3F860A92;
+    unk00 = 0.34906587f;
+    unk04 = 50.0f;
+    unk08 = 2.0943952f;
+    unk0C = 1.0471976f;
     return *this;
 }

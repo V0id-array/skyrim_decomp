@@ -8,11 +8,11 @@
 
 Obj11173e0& Obj11173e0::Function11173e0()
 {
-    unk00 = 0x3F800000;
-    unk04 = 0x3F800000;
-    unk08 = 0x3F800000;
-    unk0C = 0x3F800000;
-    unk10 = 0x3F800000;
-    unk14 = 0x3F000000;
+    unk00 = 1.0f;
+    unk04 = 1.0f;
+    unk08 = 1.0f;
+    unk0C = 1.0f;
+    unk10 = 1.0f;
+    unk14 = 0.5f;
     return *this;
 }

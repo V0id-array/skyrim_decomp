@@ -12,10 +12,10 @@ class Obj11173e0
 public:
     Obj11173e0& Function11173e0();
 
-    std::uint32_t unk00;  // 00
-    std::uint32_t unk04;  // 04
-    std::uint32_t unk08;  // 08
-    std::uint32_t unk0C;  // 0C
-    std::uint32_t unk10;  // 10
-    std::uint32_t unk14;  // 14
+    float unk00;  // 00
+    float unk04;  // 04
+    float unk08;  // 08
+    float unk0C;  // 0C
+    float unk10;  // 10
+    float unk14;  // 14
 };
