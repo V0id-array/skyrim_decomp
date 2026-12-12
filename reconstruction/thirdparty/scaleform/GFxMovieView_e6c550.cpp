@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // 0xe6c550 GFxMovieView::Ownere6c550::dtor_deleting
+// CI hash: 0xe6c550 ??_GOwnere6c550@GFxMovieView@@UEAAPEAXI@Z
 #include "GFxMovieView_e6c550.h"
 
 // Not compared: defined so the compiler emits the vtable and, beside it, the scalar deleting

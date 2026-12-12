@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none
 // 0x11756b0 Owner11756b0::~Owner11756b0
+// CI hash: 0x11756b0 ??_GOwner11756b0@@UEAAPEAXI@Z
 #include "Owner11756b0.h"
 
 // Not compared: defined so that the compiler emits the vftable and, beside it, the

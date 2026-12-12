@@ -4,6 +4,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh.json
 // Adapted bodies: none
 // 0x62dfc0 Owner62dfc0::dtor_deleting
+// CI hash: 0x62dfc0 ??_GOwner62dfc0@@UEAAPEAXI@Z
 #include "Owner62dfc0.h"
 
 // Not compared: defined so that the compiler emits the vftable and, beside it, the

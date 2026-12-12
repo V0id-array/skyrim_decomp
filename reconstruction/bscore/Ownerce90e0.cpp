@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: BSSpinLock::Lock and BSSpinLock::Unlock in ZeroOverheadHeap.h follow CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:26 and :55 (MIT); no compared ZeroOverheadHeap function body is adapted.
 // 0xce90e0 Ownerce90e0::dtor_deleting
+// CI hash: 0xce90e0 ??_GOwnerce90e0@@UEAAPEAXI@Z
 #include "Ownerce90e0.h"
 
 // Releases the heap's virtual memory region; the compiler also emits the scalar deleting destructor at 0xce90e0.
