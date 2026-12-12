@@ -12,7 +12,6 @@
 class Ownerce90e0 : public IMemoryHeap
 {
 public:
-    Ownerce90e0(std::size_t a_size, const char* a_name);
     ~Ownerce90e0() override;
 
     std::size_t Size(const void* a_block) const override;
