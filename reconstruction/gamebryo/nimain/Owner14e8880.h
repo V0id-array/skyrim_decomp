@@ -11,6 +11,8 @@ class Owner14e8880 : public BSFadeNode
 {
 public:
     // Scene nodes come from the game heap, whose singleton is initialised on first use.
+    // throw(): the compared factories have one EH state per scope and none for the inlined allocator, which a noexcept
+    // one would add (docs/cookbook-notes/126db00-inlined-noexcept-terminate-state.md).
     static void* operator new(std::size_t a_size) throw()
     {
         if (g_memoryManagerState369ac98 != 2) {
