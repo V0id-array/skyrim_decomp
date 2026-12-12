@@ -48,7 +48,9 @@ class TESAmmo;
 struct BGSDecalGroup;
 
 // The interface declarations below stand in for CommonLibSSE-NG ones (MIT, see the SPDX line).
-// Only the slots the compared function needs are declared; the rest stay as padding.
+// The virtual slots are listed in declaration order for context, but only the ones the compared
+// function could reach need to be right; the object layout is pinned by the padding members and the
+// static_asserts, not by this list.
 enum class BSEventNotifyControl : int {};
 template <class T> class BSTEventSource;
 template <class T> class BSTSmartPointer { T* ptr; };
@@ -76,14 +78,11 @@ public:
     virtual bool GetAnimationGraphManagerImpl(BSTSmartPointer<BSAnimationGraphManager>& a_out) const ;  // 02
     virtual bool SetAnimationGraphManagerImpl(BSTSmartPointer<BSAnimationGraphManager>& a_in) ;  // 03
     virtual void InitializeData() ;  // 04
-    virtual bool PopulateGraphNodesToTarget(BSScrapArray<NiAVObject*>& a_nodes) ;  // 04
     virtual void ClearData() ;  // 05
-    virtual bool ConstructAnimationGraph(BSTSmartPointer<BShkbAnimationGraph>& a_out) ;  // 05
     virtual bool Load(TESFile* a_mod) ;  // 06
     virtual bool SetupAnimEventSinks(const BSTSmartPointer<BShkbAnimationGraph>& a_animGraph) ;  // 08
     virtual TESForm* CreateDuplicateForm(bool a_createEditorID, void* a_arg2) ;  // 09
     virtual bool CheckSaveGame(BGSSaveFormBuffer* a_buf) ;  // 0D
-    virtual void PostChangeAnimationManager(const BSTSmartPointer<BShkbAnimationGraph>& a_arg1, const BSTSmartPointer<BShkbAnimationGraph>& a_arg2) ;  // 0D
     virtual void SaveGame(BGSSaveFormBuffer* a_buf) ;  // 0E
     virtual void LoadGame(BGSLoadFormBuffer* a_buf) ;  // 0F
     virtual void InitLoadGame(BGSLoadFormBuffer* a_buf) ;  // 10
@@ -181,7 +180,6 @@ public:
     virtual void SetBiped(const BSTSmartPointer<BipedAnim>& a_biped);  // 81
     virtual void RemoveWeapon(BIPED_OBJECT equipIndex);  // 82
     virtual void Unk_83(void);  // 83
-    virtual void Unk_84(void);  // 84
     virtual void SetObjectReference(TESBoundObject* a_object);  // 84
     virtual void MoveHavok(bool a_forceRec);  // 85
     virtual void GetLinearVelocity(NiPoint3& a_velocity) const;  // 86
