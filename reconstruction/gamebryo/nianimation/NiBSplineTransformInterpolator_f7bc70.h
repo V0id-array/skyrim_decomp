@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// NiBSplineTransformInterpolator, Functionf7bc70: EXE_RTTI
+// NiBSplineTransformInterpolator: EXE_RTTI; Functionf7bc70 is an RVA-derived placeholder name for this unit
 // GetControlPointCount, value, NiPoint3, NiQuaternion, NiQuatTransform, Unk_00..Unk_39: GUESS(low)
 #pragma once
 
