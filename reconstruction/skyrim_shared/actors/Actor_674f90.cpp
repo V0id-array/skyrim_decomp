@@ -7,15 +7,16 @@
 // Adapted bodies: none
 #include "Actor_674f90.h"
 
-// Game-time globals read by the day-stamp expression, bound by their addresses in the image:
-// two packed date words and one signed byte.
-// g_intimidationDateHigh, g_intimidationDateLow, g_intimidationDayByte: GUESS(low)
+// Game-time date globals, bound by their addresses in the image: two packed date words and one
+// signed day byte. Declared here because no shared header carries them yet.
+// g_intimidationDateHigh, g_intimidationDateLow, g_intimidationDayByte: GUESS(low); names inferred from the stamps they form, not from a symbol
 extern std::int32_t g_intimidationDateHigh;
 extern std::int32_t g_intimidationDateLow;
 extern char g_intimidationDayByte;
 
 // Current in-game day as one stamp: the high word is shifted into place, the low word ORed in,
 // the whole thing shifted up and the signed day byte ORed into the low bits.
+// CurrentDayStamp: GUESS(low); helper name inferred from what it computes and inlined into 0x674f90
 static inline std::int32_t CurrentDayStamp()
 {
     return ((g_intimidationDateHigh << 4) | g_intimidationDateLow) << 9 | g_intimidationDayByte;

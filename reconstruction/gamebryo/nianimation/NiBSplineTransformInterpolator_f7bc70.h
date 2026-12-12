@@ -102,6 +102,6 @@ public:
     bool Functionf7bc70(std::uint16_t channel) const;
 
 private:
-    std::uint8_t padding08[0x30 - 0x08];
+    std::uint8_t unknown08[0x30 - 0x08];
     NiQuatTransform value;  // 0x30
 };

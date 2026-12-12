@@ -8,6 +8,7 @@
 // Removes the extra data of one type from a reference's list when the reference's base object is
 // of the given form type. The base pointer is re-read after the lookup, so the null test the
 // target keeps on it survives.
+// RemoveWeaponExtra: GUESS(low); helper name inferred from what it does and inlined into 0x2ff9f0
 static void RemoveWeaponExtra(ExtraDataList& a_list, TESBoundObject* a_base)
 {
     BSExtraData* extra = a_list.GetByType(kExtraType12);
