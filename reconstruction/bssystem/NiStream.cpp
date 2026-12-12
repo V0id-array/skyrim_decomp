@@ -164,8 +164,8 @@ bool NiStream::Functionf55880(NiBinaryStream* a_out)
 {
     NiStream stream;
 
-    // LoadFile argument: OBSERVED; the target passes this in rdx as the path pointer (listing
-    // +0x2b: mov rdx, rbx), so the cast reproduces the image. It is not a real file path.
+    // LoadFile argument: OBSERVED; the target forwards this pointer as the path argument, so the
+    // cast reproduces the image. It is not a real file path.
     if (!stream.LoadFile(reinterpret_cast<const char*>(this))) {
         return false;
     }
