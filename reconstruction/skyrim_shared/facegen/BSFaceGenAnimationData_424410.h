@@ -19,8 +19,7 @@ extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
 constexpr std::uint32_t kExpressionCount = 17;
 
 struct Entry424410;
-// noexcept: the EntryHandle424410 cleanup is live across the release call and later calls keep the exception-table entry present; the merged body of Function246fe0 (and Obj246e80) only performs atomic operations, takes a spin lock, and links a node, so nothing in it can throw.
-void Function246fe0(Entry424410* a_entry) noexcept;  // callee at 0x246fe0
+void Function246fe0(Entry424410* a_entry);  // callee at 0x246fe0
 
 // Holds one reference to a queued entry.
 class EntryHandle424410

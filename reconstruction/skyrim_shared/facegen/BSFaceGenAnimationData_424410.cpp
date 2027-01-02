@@ -1,7 +1,7 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
+// Recipe: reconstruction/recipes/o2-fpfast-noeh-root-includes.json
 // 0x424410 BSFaceGenAnimationData::Function424410
 // Adapted bodies: none.
 #include "BSFaceGenAnimationData_424410.h"
@@ -32,8 +32,11 @@ void BSFaceGenAnimationData::Function424410(bool a_enable, bool a_instant)
 
     expressionKeyFrame.Function430870(0.0f);
     if (duration > 0.0f) {
-        // Inferred: the list is shorter than the array, whose last two values are zero without being written out.
-        float values[kExpressionCount] = { 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f };
+        // The last two values, for combat, are omitted and zero-initialized by the language (15 explicit elements: 7 dialogue + 8 mood).
+        float values[kExpressionCount] = {
+            0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,        // dialogue
+            0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,  // mood
+        };
         if (!exprOverride) {
             Function4246c0(values);
         }
