@@ -80,6 +80,7 @@ void TESRace::InitializeData()
     unarmedEquipSlot = nullptr;
 
     for (int i = 0; i < 32; ++i) {
+        // literal: OBSERVED; empty string
         static const BSFixedString kEmpty("");
         bipedObjectNameA[i] = kEmpty;
     }
